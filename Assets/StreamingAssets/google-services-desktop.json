@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "655528745803",
+    "project_id": "unitysdkintegrationtest",
+    "storage_bucket": "unitysdkintegrationtest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655528745803:android:8cd7513730ede6c53666ce",
+        "android_client_info": {
+          "package_name": "com.test.sdkintegration"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPktD3o3-c12WjeN_DdmWcnnGxIOj3lYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
